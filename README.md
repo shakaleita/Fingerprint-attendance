@@ -1,5 +1,7 @@
 # Fingerprint Attendance
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Fingerprint attendance system project in C# — source code, local demo and automated tests.**
 
