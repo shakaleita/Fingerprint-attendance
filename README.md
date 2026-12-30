@@ -1,5 +1,11 @@
 # Fingerprint Attendance
 
+<!-- DS9-discovery -->
+**Fingerprint attendance system project in C# — source code, local demo and automated tests.**
+
+Employee attendance events, check-in and check-out validation and event deduplication. This demonstration uses no actual fingerprints, biometric templates or reader hardware. Includes a browser workspace, terminal mode and guided engineering tour. A focused learning and portfolio project, not a production management system.
+<!-- /DS9-discovery -->
+
 <!-- DS9-tour-intro -->
 **Attendance events without collecting a single fingerprint.**
 
