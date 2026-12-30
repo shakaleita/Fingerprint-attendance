@@ -2,6 +2,10 @@
 
 # إدارة الحضور
 
+
+![مخطط آلية عمل Attendance Events](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [تحميل المشروع](https://github.com/shakaleita/Fingerprint-attendance/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Fingerprint-attendance/actions)
